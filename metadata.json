@@ -1,0 +1,6 @@
+{
+  "name": "联机消除对战游戏",
+  "description": "基于Socket.io的联机1v1对战消除类益智游戏，支持房间管理、地图同步以及趣味道具干扰机制。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
